@@ -1,10 +1,1 @@
-{
-  "name": "MAI \u2014 Personal AI",
-  "short_name": "MAI",
-  "start_url": "./index.html",
-  "display": "standalone",
-  "background_color": "#0c0e14",
-  "theme_color": "#10131b",
-  "description": "A local-first personal AI workspace with memory, planning, and user-controlled boundaries.",
-  "icons": []
-}
+{"name":"MAI — My Autonomous Intelligence","short_name":"MAI","start_url":"./index.html","display":"standalone","background_color":"#090d17","theme_color":"#0b1020","description":"A personal research workspace with free source-linked research and local memory.","icons":[]}
